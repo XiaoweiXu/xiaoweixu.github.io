@@ -103,8 +103,8 @@
           .visit-diagram-subtitle { font-size:14px; color:#687580; margin:0 0 19px; }
           .journey-key { display:grid; grid-template-columns: 1.13fr 1.55fr 1.2fr; gap:12px; font-size:12px; font-weight:600; color:#164c7e; border-bottom:2px solid #dce5ec; padding:0 12px 9px; }
           .journey-list { padding:0; margin:0; list-style:none; }
-          .journey-row { display:grid; grid-template-columns: 1.13fr 1.55fr 1.2fr; gap:12px; margin:0; padding:13px 0; border-bottom:1px solid #e6ecf0; align-items:stretch; }
-          .journey-cell { padding:11px 12px; background:#fff; min-width:0; border-radius:3px; }
+          .journey-row { display:grid; grid-template-columns: 1.13fr 1.55fr 1.2fr; gap:12px; margin:0; padding:15px 0; border-bottom:1px solid #e6ecf0; align-items:stretch; }
+          .journey-cell { padding:14px 15px; background:#fff; min-width:0; border-radius:3px; }
           .journey-row:nth-child(even) .journey-cell { background:#f7f9fb; }
           .journey-row .journey-cell:first-child { border-left:3px solid #467396; }
           /* Ongoing visitors are highlighted with a soft green accent. */
@@ -121,7 +121,7 @@
           .visit-pill.oral { color:#795b22; background:#f9f0dc; }
           .visit-pill.current { color:#5f6e7c; background:#eaf0f3; }
           .visit-footnote { color:#6d7983; font-size:12px; line-height:1.65; margin:12px 0 0; }
-          .visit-info { margin-top:28px; padding:22px 26px; border:1px solid #dee7ee; background:#f7f9fb; border-radius:4px; }
+          .visit-info { margin-top:28px; padding:25px 28px; border:1px solid #dee7ee; background:#f7f9fb; border-radius:4px; }
           .visit-info h3 { font-size:21px; font-weight:600; margin:0 0 10px; color:#222; }
           .visit-info p { font-size:14px; line-height:1.72; color:#4b5661; margin:6px 0 10px; }
           @media (max-width:767px) {
@@ -140,31 +140,31 @@
         </style>
         <style id="site-wide-typography-2026">
           /* Consistent typography throughout the academic website.
-             Scale: 38 / 28 / 22 / 18 / 16 / 14 / 12 px (desktop).
+             Scale: 44 / 32 / 26 / 22 / 18 / 16 / 14 px (desktop).
              Visually equal roles share the same size across sections. */
           :root {
             --site-font: "Helvetica Neue", Helvetica, Arial, "PingFang SC", sans-serif;
             --site-ink: #303842;
             --site-muted: #657280;
             --site-accent: #164c7e;
-            --site-h1: 38px;
-            --site-h2: 28px;
-            --site-h3: 22px;
-            --site-h4: 18px;
-            --site-body: 16px;
-            --site-meta: 14px;
-            --site-caption: 12px;
+            --site-h1: 46px;
+            --site-h2: 34px;
+            --site-h3: 28px;
+            --site-h4: 24px;
+            --site-body: 19px;
+            --site-meta: 17px;
+            --site-caption: 15px;
           }
           html { -webkit-text-size-adjust: 100%; }
           body, button, input, select, textarea {
             font-family: var(--site-font);
           }
-          body { font-size: var(--site-body); font-weight: 400; line-height: 1.65; color: var(--site-ink); }
+          body { font-size: var(--site-body); font-weight: 400; line-height: 30px; color: var(--site-ink); }
           p, li { font-size: inherit; }
           /* Bootstrap's .lead formerly enlarged News and Publications to 21px. */
           section .container.lead, section .container-fluid.lead {
             font-size: var(--site-body);
-            line-height: 1.7;
+            line-height: 31px;
             font-weight: 400;
           }
           h1, h2, h3, h4, h5, h6 { font-family: var(--site-font); color: #252e38; }
@@ -173,11 +173,11 @@
           section h3 { font-size: var(--site-h3); line-height: 1.35; font-weight: 600; }
           section h4 { font-size: var(--site-h4); line-height: 1.4; font-weight: 600; }
           section h5 { font-size: var(--site-meta); line-height: 1.45; }
-          section p, section li { line-height: 1.7; }
+          section p, section li { line-height: 31px; }
           #home h4, #contact h4 { font-size: var(--site-h4); line-height: 1.45; }
-          #home p { font-size: var(--site-body); line-height: 1.7; }
+          #home p { font-size: var(--site-body); line-height: 31px; }
           .profile-role { font-size: var(--site-h4); }
-          .profile-research { font-size: var(--site-body); line-height: 1.7; }
+          .profile-research { font-size: var(--site-body); line-height: 31px; }
           .navbar .navbar-nav > li > a { font-size: 15px; line-height: 20px; font-weight: 500; }
           .navbar .navbar-brand { font-size: 17px; }
           .navbar .current-university { font-size: 15px; }
@@ -186,49 +186,70 @@
           /* Text-rich legacy sections match the visitor introduction. */
           #intro p, #news li, #publications li, #service li,
           #resources li, #datasets li, #contact p,
-          #contact li { font-size: var(--site-body); line-height: 1.72; }
+          #contact li { font-size: var(--site-body); line-height: 31px; }
           #news ul, #publications ul, #service ul, #resources ul,
           #datasets ul { font-size: var(--site-body); }
-          /* Consistent left alignment also prevents stretched word spacing on phones. */
+          /* Consistent justified prose; headings, short metadata and badges remain left aligned. */
           #intro p, #news li, #publications li, #service li,
-          #resources li, #datasets li {
-            text-align: left;
-            text-align-last: auto;
+          #resources li, #datasets li, #contact p,
+          #visiting .visit-hero p, #visiting .visit-intro,
+          #visiting .visit-info p, #visiting .journey-description,
+          #visiting .visit-footnote {
+            text-align: justify;
+            text-align-last: left;
+            text-justify: inter-word;
             hyphens: auto;
+            overflow-wrap: break-word;
+          }
+          #visiting .journey-name, #visiting .journey-stage,
+          #visiting .journey-outcome, #visiting .visit-diagram-subtitle {
+            text-align: left;
           }
           #news li, #publications li, #service li,
           #resources li, #datasets li { margin-bottom: 7px; }
           /* Visitors: identical typographic levels with the rest of the site. */
-          #visiting { font-size: var(--site-body); line-height: 1.7; }
+          #visiting { font-size: var(--site-body); line-height: 31px; }
           #visiting .visit-hero h2 { font-size: var(--site-h2); line-height: 1.3; font-weight: 650; }
           #visiting .visit-diagram-title, #visiting .visit-info h3 {
             font-size: var(--site-h3); line-height: 1.35; font-weight: 600;
           }
           #visiting .visit-hero p, #visiting .visit-intro, #visiting .visit-info p {
-            font-size: var(--site-body); line-height: 1.72;
+            font-size: var(--site-body); line-height: 31px;
           }
-          #visiting .journey-name { font-size: var(--site-h4); line-height: 1.4; font-weight: 600; }
+          /* Visiting names are now nearly the same size as News body text. */
+          #visiting .journey-name { font-size: 20px; line-height: 1.4; font-weight: 600; }
           #visiting .journey-outcome, #visiting .journey-description {
-            font-size: var(--site-body); line-height: 1.6;
+            font-size: var(--site-body); line-height: 29px;
           }
-          #visiting .journey-stage, #visiting .visit-diagram-subtitle {
-            font-size: var(--site-meta); line-height: 1.58;
-          }
+          #visiting .journey-stage { font-size: 18px; line-height: 25px; }
+          #visiting .visit-diagram-subtitle { font-size: var(--site-meta); line-height: 25px; }
           #visiting .journey-key, #visiting .visit-tags span, #visiting .visit-pill {
-            font-size: 13px;
+            font-size: 16px;
           }
           #visiting .visit-cta, #visiting .visit-datasets-link { font-size: var(--site-meta); }
           #visiting .visit-kicker, #visiting .visit-footnote { font-size: var(--site-caption); }
           #visiting .visit-info p:last-child { margin-bottom: 0; }
           @media (max-width: 767px) {
-            :root { --site-h1: 32px; --site-h2: 26px; --site-h3: 20px;
-                    --site-h4: 17px; --site-body: 15px; --site-meta: 13px; }
+            :root { --site-h1: 38px; --site-h2: 30px; --site-h3: 24px;
+                    --site-h4: 22px; --site-body: 18px; --site-meta: 16px; --site-caption: 14px; }
             .navbar .current-university { font-size: 13px; }
             #visiting .journey-cell:nth-child(2)::before,
             #visiting .journey-cell:nth-child(3)::before { font-size: 11px; }
             #visiting .visit-hero { padding: 20px 19px; }
             #visiting .visit-info { padding: 19px; }
             #news li, #publications li { margin-bottom: 9px; }
+            /* Mobile: preserve the previous absolute line rhythm after the 1px font increase. */
+            body { line-height: 28px; }
+            section .container.lead, section .container-fluid.lead,
+            section p, section li, #home p, .profile-research,
+            #visiting, #visiting .visit-hero p, #visiting .visit-intro,
+            #visiting .visit-info p, #intro p, #news li,
+            #publications li, #service li, #resources li,
+            #datasets li, #contact p, #contact li { line-height: 29px; }
+            #visiting .journey-name { font-size: 19px; }
+            #visiting .journey-stage { font-size: 17px; }
+            #visiting .journey-outcome, #visiting .journey-description { line-height: 27px; }
+            #visiting .journey-stage, #visiting .visit-diagram-subtitle { line-height: 24px; }
           }
         </style>
     </head>
