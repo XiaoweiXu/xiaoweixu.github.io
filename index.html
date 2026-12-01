@@ -5,7 +5,7 @@
         <meta charset="utf-8"/>
         <title>Xiaowei Xu | ScaDS.AI, Leipzig University</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <meta name="description" content="Xiaowei Xu leads a Junior Research Group at ScaDS.AI, Leipzig University, working on structure-aware machine learning, medical AI, and efficient learning. Two full-time PhD positions are open."/>
+        <meta name="description" content="Xiaowei Xu leads a Junior Research Group at ScaDS.AI, Leipzig University, working on structure-aware machine learning, medical AI, and efficient learning. I welcome online and on-site visiting students and scholars."/>
         
         <!-- Font Awesome Icons -->
         <link rel="stylesheet" href="css/font-awesome.min.css"/>
@@ -33,31 +33,30 @@
 
         <style>
             html { scroll-behavior: smooth; }
-            #open-positions, #intro, #news, #contact { scroll-margin-top: 95px; }
+            #visiting, #intro, #news, #contact { scroll-margin-top: 95px; }
             .current-affiliation { color: #164c7e !important; font-weight: 800; letter-spacing: -.4px; }
             .current-university { font-size: 16px; color: #333 !important; }
             .profile-name { margin-bottom: 10px; }
             .profile-role { color: #164c7e; font-weight: 600; }
             .profile-research { font-size: 19px; line-height: 1.6; margin: 18px 0 12px; }
             .profile-topics { color: #555; }
-            .hiring-nav { color: #a51f2b !important; font-weight: 700; }
-            #open-positions { padding: 22px 0 10px; clear: both; }
-            .hiring-card { background: #fff7ed; border: 1px solid #f0d5b4; border-left: 6px solid #b74616; border-radius: 8px; padding: 28px 32px; color: #252b35; box-shadow: 0 4px 16px rgba(23,43,65,.06); }
-            .hiring-tag { color: #9b3510; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; }
-            .hiring-card h2 { margin: 10px 0; font-weight: 700; color: #71280f; }
-            .hiring-subtitle { font-size: 19px; line-height: 1.5; }
-            .hiring-card p { font-size: 16px; line-height: 1.7; }
-            .hiring-details { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
-            .hiring-details span { background: #fff; border: 1px solid #ecd1ae; border-radius: 20px; padding: 5px 12px; font-size: 14px; font-weight: 600; }
-            .hiring-card a { color: #80300f; text-decoration: underline; overflow-wrap: anywhere; }
-            .hiring-card .hiring-button { display: inline-block; background: #a43c15; color: #fff; padding: 11px 20px; border-radius: 5px; text-decoration: none; font-weight: 700; margin: 5px 0 16px; }
-            .hiring-card .hiring-button:hover, .hiring-card .hiring-button:focus { background: #782b0e; }
-            .hiring-chinese { border-top: 1px solid #ecd1ae; padding-top: 15px; margin-bottom: 0; }
-            .hiring-news { background: #fff7ed; border-left: 3px solid #b74616; padding: 9px 12px; margin: 10px 0; }
+
+
+
+
+
+
+
+
+
+
+
+
+
             @media (max-width: 767px) {
                 #home { margin-top: 75px !important; }
-                .hiring-card { padding: 22px 18px; }
-                .hiring-card h2 { font-size: 25px; }
+
+
                 .current-university { font-size: 13px; padding-left: 5px; padding-right: 5px; }
             }
         </style>
@@ -65,7 +64,7 @@
         <style id="body-text-alignment">
             /* Justify prose and content lists, preserving headings and contact details. */
             #intro p,
-            #open-positions p:not(.hiring-subtitle),
+
             #news li,
             #publications li,
             #service li,
@@ -80,6 +79,157 @@
         <style id="institution-history-style">
             .institution-history { display: inline-flex; align-items: center; gap: 8px; padding: 5px 8px; vertical-align: middle; }
             .institution-history img { display: block; width: 40px; height: auto; border: 0; }
+        </style>
+        <style id="visiting-program-style">
+          /* Visiting section follows the existing site's blue/white editorial language. */
+          #visiting { padding: 28px 0 42px; scroll-margin-top: 95px; color: #333; }
+          .visiting-nav { color: #164c7e !important; font-weight: 600 !important; }
+          #visiting h2, #visiting h3, #visiting h4 { font-family: inherit; letter-spacing: normal; }
+          #visiting a { color: #164c7e; }
+          #visiting a:hover, #visiting a:focus { color: #0c365a; text-decoration: underline; }
+          .visit-hero { padding: 26px 30px 25px; border: 1px solid #dfe7ed; border-left: 5px solid #164c7e; background: #f7f9fb; border-radius: 4px; }
+          .visit-kicker { font-size: 12px; color: #617282; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 5px; }
+          .visit-hero h2 { font-size: 30px; color: #222; font-weight: 600; line-height: 1.28; margin: 8px 0 13px; }
+          .visit-hero p { color: #424a52; font-size: 15px; line-height: 1.7; max-width: 1010px; margin: 0 0 12px; }
+          .visit-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 15px 0 17px; }
+          .visit-tags span { border: 1px solid #d1dce5; background: #fff; color: #425c70; border-radius: 3px; font-size: 12px; font-weight: 500; padding: 5px 10px; }
+          #visiting .visit-cta { background: #164c7e; border: 1px solid #164c7e; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 16px; border-radius: 4px; display: inline-block; }
+          #visiting .visit-cta:hover, #visiting .visit-cta:focus { background:#113d63; text-decoration:none; }
+          .visit-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+          #visiting .visit-datasets-link { display:inline-block; padding:9px 16px; border:1px solid #c7d7e4; border-radius:4px; background:#fff; color:#164c7e; font-size:14px; font-weight:600; text-decoration:none; }
+          #visiting .visit-datasets-link:hover, #visiting .visit-datasets-link:focus { background:#edf3f8; border-color:#9bbbd2; text-decoration:none; }
+          .visit-intro { color:#454e58; font-size:15px; line-height:1.75; margin:24px 0 19px; }
+          .visit-diagram-title { font-size:24px; font-weight:600; color:#222; margin:22px 0 6px; }
+          .visit-diagram-subtitle { font-size:14px; color:#687580; margin:0 0 19px; }
+          .journey-key { display:grid; grid-template-columns: 1.13fr 1.55fr 1.2fr; gap:12px; font-size:12px; font-weight:600; color:#164c7e; border-bottom:2px solid #dce5ec; padding:0 12px 9px; }
+          .journey-list { padding:0; margin:0; list-style:none; }
+          .journey-row { display:grid; grid-template-columns: 1.13fr 1.55fr 1.2fr; gap:12px; margin:0; padding:13px 0; border-bottom:1px solid #e6ecf0; align-items:stretch; }
+          .journey-cell { padding:11px 12px; background:#fff; min-width:0; border-radius:3px; }
+          .journey-row:nth-child(even) .journey-cell { background:#f7f9fb; }
+          .journey-row .journey-cell:first-child { border-left:3px solid #467396; }
+          /* Ongoing visitors are highlighted with a soft green accent. */
+          .journey-row.ongoing-row .journey-cell { background:#f3faf5 !important; border:1px solid #d9e9df; }
+          .journey-row.ongoing-row .journey-cell:first-child { border-left:3px solid #4f8d65; }
+          .journey-row.ongoing-row .journey-name { color:#1f5e3b; }
+          .journey-row.ongoing-row .journey-stage { color:#5a6d61; }
+          .journey-row.ongoing-row .journey-outcome { color:#2b6141; }
+          .journey-name { font-size:17px; font-weight:600; line-height:1.35; color:#222; margin:0 0 6px; }
+          .journey-stage { font-size:13px; line-height:1.55; color:#656e77; margin:0; }
+          .journey-outcome { color:#233c54; font-size:14px; line-height:1.5; font-weight:600; margin:4px 0 5px; }
+          .journey-description { font-size:13px; line-height:1.62; color:#505d68; margin:0; }
+          .visit-pill { display:inline-block; padding:3px 7px; margin:0 4px 4px 0; font-size:11px; font-weight:600; color:#164c7e; background:#e9f0f7; border-radius:3px; }
+          .visit-pill.oral { color:#795b22; background:#f9f0dc; }
+          .visit-pill.current { color:#5f6e7c; background:#eaf0f3; }
+          .visit-footnote { color:#6d7983; font-size:12px; line-height:1.65; margin:12px 0 0; }
+          .visit-info { margin-top:28px; padding:22px 26px; border:1px solid #dee7ee; background:#f7f9fb; border-radius:4px; }
+          .visit-info h3 { font-size:21px; font-weight:600; margin:0 0 10px; color:#222; }
+          .visit-info p { font-size:14px; line-height:1.72; color:#4b5661; margin:6px 0 10px; }
+          @media (max-width:767px) {
+            #visiting { padding-top:20px; }
+            .visit-hero { padding:20px 18px; }
+            .visit-hero h2 { font-size:25px; }
+            .journey-key { display:none; }
+            .journey-row { display:block; padding:13px 0; }
+            .journey-cell { border:0; padding:9px 13px; border-radius:0; background:#f7f9fb !important; }
+            .journey-cell:first-child { padding-top:12px; }
+            .journey-cell:last-child { padding-bottom:12px; }
+            .journey-cell:nth-child(2)::before { content:'RESEARCH'; display:block; color:#788591; font-size:10px; font-weight:700; letter-spacing:.8px; margin-bottom:4px; }
+            .journey-cell:nth-child(3)::before { content:'NEXT STEP / CURRENT STATUS'; display:block; color:#788591; font-size:10px; font-weight:700; letter-spacing:.8px; margin-bottom:4px; }
+            .visit-info { padding:17px; }
+          }
+        </style>
+        <style id="site-wide-typography-2026">
+          /* Consistent typography throughout the academic website.
+             Scale: 38 / 28 / 22 / 18 / 16 / 14 / 12 px (desktop).
+             Visually equal roles share the same size across sections. */
+          :root {
+            --site-font: "Helvetica Neue", Helvetica, Arial, "PingFang SC", sans-serif;
+            --site-ink: #303842;
+            --site-muted: #657280;
+            --site-accent: #164c7e;
+            --site-h1: 38px;
+            --site-h2: 28px;
+            --site-h3: 22px;
+            --site-h4: 18px;
+            --site-body: 16px;
+            --site-meta: 14px;
+            --site-caption: 12px;
+          }
+          html { -webkit-text-size-adjust: 100%; }
+          body, button, input, select, textarea {
+            font-family: var(--site-font);
+          }
+          body { font-size: var(--site-body); font-weight: 400; line-height: 1.65; color: var(--site-ink); }
+          p, li { font-size: inherit; }
+          /* Bootstrap's .lead formerly enlarged News and Publications to 21px. */
+          section .container.lead, section .container-fluid.lead {
+            font-size: var(--site-body);
+            line-height: 1.7;
+            font-weight: 400;
+          }
+          h1, h2, h3, h4, h5, h6 { font-family: var(--site-font); color: #252e38; }
+          h1, #home .profile-name { font-size: var(--site-h1); line-height: 1.2; font-weight: 650; }
+          section h2 { font-size: var(--site-h2); line-height: 1.3; font-weight: 650; }
+          section h3 { font-size: var(--site-h3); line-height: 1.35; font-weight: 600; }
+          section h4 { font-size: var(--site-h4); line-height: 1.4; font-weight: 600; }
+          section h5 { font-size: var(--site-meta); line-height: 1.45; }
+          section p, section li { line-height: 1.7; }
+          #home h4, #contact h4 { font-size: var(--site-h4); line-height: 1.45; }
+          #home p { font-size: var(--site-body); line-height: 1.7; }
+          .profile-role { font-size: var(--site-h4); }
+          .profile-research { font-size: var(--site-body); line-height: 1.7; }
+          .navbar .navbar-nav > li > a { font-size: 15px; line-height: 20px; font-weight: 500; }
+          .navbar .navbar-brand { font-size: 17px; }
+          .navbar .current-university { font-size: 15px; }
+          .btn, .btn-primary, .btn-default { font-size: var(--site-meta); font-family: var(--site-font); }
+          .label { font-size: var(--site-caption); font-weight: 600; line-height: 1.3; }
+          /* Text-rich legacy sections match the visitor introduction. */
+          #intro p, #news li, #publications li, #service li,
+          #resources li, #datasets li, #contact p,
+          #contact li { font-size: var(--site-body); line-height: 1.72; }
+          #news ul, #publications ul, #service ul, #resources ul,
+          #datasets ul { font-size: var(--site-body); }
+          /* Consistent left alignment also prevents stretched word spacing on phones. */
+          #intro p, #news li, #publications li, #service li,
+          #resources li, #datasets li {
+            text-align: left;
+            text-align-last: auto;
+            hyphens: auto;
+          }
+          #news li, #publications li, #service li,
+          #resources li, #datasets li { margin-bottom: 7px; }
+          /* Visitors: identical typographic levels with the rest of the site. */
+          #visiting { font-size: var(--site-body); line-height: 1.7; }
+          #visiting .visit-hero h2 { font-size: var(--site-h2); line-height: 1.3; font-weight: 650; }
+          #visiting .visit-diagram-title, #visiting .visit-info h3 {
+            font-size: var(--site-h3); line-height: 1.35; font-weight: 600;
+          }
+          #visiting .visit-hero p, #visiting .visit-intro, #visiting .visit-info p {
+            font-size: var(--site-body); line-height: 1.72;
+          }
+          #visiting .journey-name { font-size: var(--site-h4); line-height: 1.4; font-weight: 600; }
+          #visiting .journey-outcome, #visiting .journey-description {
+            font-size: var(--site-body); line-height: 1.6;
+          }
+          #visiting .journey-stage, #visiting .visit-diagram-subtitle {
+            font-size: var(--site-meta); line-height: 1.58;
+          }
+          #visiting .journey-key, #visiting .visit-tags span, #visiting .visit-pill {
+            font-size: 13px;
+          }
+          #visiting .visit-cta, #visiting .visit-datasets-link { font-size: var(--site-meta); }
+          #visiting .visit-kicker, #visiting .visit-footnote { font-size: var(--site-caption); }
+          #visiting .visit-info p:last-child { margin-bottom: 0; }
+          @media (max-width: 767px) {
+            :root { --site-h1: 32px; --site-h2: 26px; --site-h3: 20px;
+                    --site-h4: 17px; --site-body: 15px; --site-meta: 13px; }
+            .navbar .current-university { font-size: 13px; }
+            #visiting .journey-cell:nth-child(2)::before,
+            #visiting .journey-cell:nth-child(3)::before { font-size: 11px; }
+            #visiting .visit-hero { padding: 20px 19px; }
+            #visiting .visit-info { padding: 19px; }
+            #news li, #publications li { margin-bottom: 9px; }
+          }
         </style>
     </head>
     
@@ -133,7 +283,7 @@
                         <li class="page-scroll">
                             <a onclick="javascript:reset_menus();$('#tab-news-content').show();" href="#news">News</a>
                         </li>
-                        <li class="page-scroll"><a class="hiring-nav" href="#open-positions">2 PhD openings</a></li>
+                        <li class="page-scroll"><a class="visiting-nav" href="#visiting">Visiting</a></li>
                         <li class="dropdown">
                             <a class="dropdown-toggle" data-toggle="dropdown" href="#">
                                 Publications<span class="caret"></span></a>
@@ -212,7 +362,7 @@
                     <p><strong>Email:</strong> <a href="mailto:xiaowei.xu@uni-leipzig.de">xiaowei.xu@uni-leipzig.de</a><br>
                         <strong>Office:</strong> D03.41 &middot; Uferstra&szlig;e 11, Leipzig, Germany</p>
                     <!-- <p class="profile-topics">Medical AI &middot; Multimodal Learning &middot; Efficient Machine Learning</p> -->
-                    <p><a class="btn btn-primary" href="#open-positions">We are hiring: 2 PhD positions &raquo;</a></p>
+                    <p><a class="btn btn-primary" href="#visiting">Visiting Students &amp; Scholars &raquo;</a></p>
 
                 </div>
 
@@ -247,43 +397,6 @@
                 
             </div>
         </section>
-        
-
-        <!-- Always visible: independent of the legacy collapsible sections. -->
-        <section id="open-positions" aria-labelledby="open-positions-title">
-            <div class="container">
-                <div class="hiring-card">
-                    <span class="hiring-tag">JOIN OUR GROUP &middot; LEIPZIG, GERMANY</span>
-                    <h2 id="open-positions-title">Two PhD positions in Machine Learning</h2>
-                    <p class="hiring-subtitle">Structure-Aware Machine Learning &amp; Medical AI<br>
-                        ScaDS.AI &middot; Leipzig University</p>
-                    <div class="hiring-details"><span>2 openings</span><span>Full-time (100%)</span><span>Start as soon as possible</span></div>
-                    <p>We are looking for motivated doctoral researchers to develop machine learning methods that
-                        use spatial, temporal, and distributional structures. Topics include medical image analysis,
-                        multimodal learning, robustness under distribution shifts, and efficient learning.</p>
-                    <p><strong>Research Environment:</strong> Founded in 1409, Leipzig University is one of Germany's oldest research universities. 
-                            ScaDS.AI is one of Germany's five national AI competence centers, offering an excellent interdisciplinary research environment 
-                            and access to powerful HPC infrastructure, including over 800 NVIDIA H100/A100 GPUs through shared computing facilities.</p>
-                    <p>Research Focus: Structure-Aware Machine Learning, including representation learning, computer vision, spatial-temporal modeling, domain generalization, and medical AI.</p>
-                    <p>Positions: 2 fully funded PhD positions (100% full-time, TV-L E13, subject to final confirmation).</p>
-                    <p>Applicants with a background in computer science, machine learning, electrical engineering,
-                        mathematics, or a related field are welcome. Experience in deep learning and programming is valuable;
-                        an interest in methodological research and real-world applications is essential.</p>
-                                         <div class="application-alert" role="status">
-                         <strong>IMPORTANT UPDATE (November 2026): Temporary application email</strong><br>
-                         Due to a cyberattack affecting Leipzig University's IT systems, my university email account is currently unavailable.
-                         Until service is restored, please send PhD applications, CVs, and related inquiries directly to my temporary email:
-                         <a href="mailto:xiaoweixu.ai@gmail.com">xiaoweixu.ai@gmail.com</a>.
-                         Please do not send applications to the university address for the time being.
-                     </div>
-                     <p><strong>How to apply:</strong> Please email your CV and a brief description of your research interests,
-                         together with relevant publications or project links, if available, to
-                         <a class="application-email" href="mailto:xiaoweixu.ai@gmail.com">xiaoweixu.ai@gmail.com</a>.
-                         Suggested subject: <strong>PhD Application &ndash; Your Name</strong>.</p>
-                     <a class="hiring-button" href="mailto:xiaoweixu.ai@gmail.com?subject=PhD%20Application%20-%20Your%20Name">Apply by email &rarr;</a>
-                </div>
-            </div>
-        </section>
 
         <!-- Home Section -->
         <section name="intro" id="intro">
@@ -313,12 +426,82 @@
                         reproducible research. Our datasets and code are available through
                         <a href="https://github.com/XiaoweiXu">GitHub</a> and
                         <a href="https://www.kaggle.com/xiaoweixumedicalai/datasets">Kaggle</a>.
-                        Please get in touch if you are interested in collaborating or joining the group.</p>
+                        Please get in touch if you are interested in visiting research or collaboration.</p>
                 </div>
             </div>
         </section>
 
-        
+        <!-- Visiting students and scholars: independent of legacy collapsible navigation. -->
+        <section id="visiting" aria-labelledby="visiting-title">
+          <div class="container">
+            <div class="visit-hero">
+              <div class="visit-kicker">Research visits · Online &amp; Leipzig</div>
+              <h2 id="visiting-title">Visiting Students &amp; Scholars</h2>
+              <p>I welcome motivated visiting students and scholars for <strong>online (remote)</strong> and <strong>on-site</strong> research collaborations throughout the year. Opportunities are open to researchers at different career stages, including high-school, undergraduate, Master’s, and PhD students, as well as visiting scholars.</p>
+              <p><strong>I genuinely enjoy working with students from different disciplines, experiences, and stages of education.</strong> Curiosity, initiative, and thoughtful questions matter more to me than a particular academic background or an existing publication record. I encourage visitors to bring their own ideas and grow them into independent research projects.</p>
+              <p>Our research spans structure-aware machine learning, computer vision, medical AI, multimodal learning, and robust representation learning. We aim to develop focused projects with clear questions, rigorous evaluation, and opportunities for academic publication.</p>
+              <p>To help students get started, I have made <strong>13 research datasets publicly available on <a href="https://www.kaggle.com/xiaoweixumedicalai/datasets" target="_blank" rel="noopener noreferrer">Kaggle</a></strong>. You are welcome to explore them and propose interesting research questions independently. I can provide guidance on research directions, methods, and experiments, and where feasible and appropriately approved, help identify additional datasets for collaborative projects.</p>
+              <div class="visit-tags" aria-label="Visitor opportunities"><span>Online / remote visits</span><span>On-site in Leipzig</span><span>All study levels</span><span>Visiting scholars</span></div>
+              <div class="visit-actions">
+                <a class="visit-cta" href="mailto:xiaoweixu.ai@gmail.com?subject=Visiting%20Research%20Inquiry">Enquire about a research visit</a>
+                <a class="visit-datasets-link" href="https://www.kaggle.com/xiaoweixumedicalai/datasets" target="_blank" rel="noopener noreferrer">Explore 13 public datasets &#8599;</a>
+              </div>
+            </div>
+            <p class="visit-intro">Over the years, I have collaborated with visiting students from a range of academic backgrounds. The selection below highlights their contributions during our research collaborations and their subsequent academic or professional paths.</p>
+            <h3 class="visit-diagram-title">Selected Visiting Researchers &amp; Outcomes</h3>
+            <p class="visit-diagram-subtitle">Previous and current visitors · research milestones · next steps</p>
+            <div class="journey-key" aria-hidden="true"><span>Visiting student / institution</span><span>Research contribution</span><span>Subsequent pathway / current status</span></div>
+            <ol class="journey-list" aria-label="Visiting students and their research outcomes">
+              <li class="journey-row">
+                <div class="journey-cell"><h4 class="journey-name"><a href="https://www.yutianchen.blog/" target="_blank" rel="noopener noreferrer">Yutian Chen</a></h4><p class="journey-stage">High-school visiting student<br>Guangdong Foreign Languages Institute</p></div>
+                <div class="journey-cell"><span class="visit-pill">Frontiers in Cardiovascular Medicine · 2022</span><p class="journey-outcome">Temporal-consistent cardiac MRI segmentation</p><p class="journey-description">Co-authored a <a href="https://doi.org/10.3389/fcvm.2022.804442" target="_blank" rel="noopener noreferrer">cardiac MRI segmentation study</a> during a high-school research visit.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">Carnegie Mellon → Stanford</p><p class="journey-description">Completed a B.S. at Carnegie Mellon University; currently a Computer Science PhD student at Stanford University.</p></div>
+              </li>
+              <li class="journey-row">
+                <div class="journey-cell"><h4 class="journey-name">Kaikai Liu</h4><p class="journey-stage">Master’s visiting student<br>Northwest A&amp;F University</p></div>
+                <div class="journey-cell"><span class="visit-pill">BMVC 2023</span><span class="visit-pill">ISBI 2024</span><p class="journey-outcome">Echocardiography and regional wall motion</p><p class="journey-description">Co-authored papers at <a href="https://proceedings.bmvc2023.org/462/" target="_blank" rel="noopener noreferrer">BMVC 2023</a> and <a href="https://ieeexplore.ieee.org/document/10635379/" target="_blank" rel="noopener noreferrer">ISBI 2024</a>.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">Xiaohongshu (RED)</p><p class="journey-description">Continued his career in the technology industry.</p></div>
+              </li>
+              <li class="journey-row">
+                <div class="journey-cell"><h4 class="journey-name">Jiawei Zhang</h4><p class="journey-stage">PhD visiting student<br>Fudan University</p></div>
+                <div class="journey-cell"><span class="visit-pill">ICASSP / IJCNN 2021</span><span class="visit-pill">Pattern Recognition 2025</span><p class="journey-outcome">Structure-aware image segmentation</p><p class="journey-description">Co-authored research on retinal vessel segmentation and <a href="https://www.sciencedirect.com/science/article/pii/S0031320324007829" target="_blank" rel="noopener noreferrer">multi-scale dense connections</a>.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">Peng Cheng Laboratory</p><p class="journey-description">Continued into a research career at Peng Cheng Laboratory, Shenzhen.</p></div>
+              </li>
+              <li class="journey-row">
+                <div class="journey-cell"><h4 class="journey-name">Shanshan Song</h4><p class="journey-stage">Master’s visiting student<br>University of Science and Technology Beijing</p></div>
+                <div class="journey-cell"><span class="visit-pill">Medical Image Analysis · 2025</span><p class="journey-outcome">Aortic dissection segmentation</p><p class="journey-description">First author of a <a href="https://pubmed.ncbi.nlm.nih.gov/40049028/" target="_blank" rel="noopener noreferrer">Medical Image Analysis</a> paper on domain-informed segmentation with clinically oriented evaluation.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">HKUST</p><p class="journey-description">Continued research at the Hong Kong University of Science and Technology.</p></div>
+              </li>
+              <li class="journey-row ongoing-row">
+                <div class="journey-cell"><h4 class="journey-name"><a href="https://zyh.sh/" target="_blank" rel="noopener noreferrer">Yinheng Zhu</a></h4><p class="journey-stage">PhD visiting researcher<br>Tsinghua University</p></div>
+                <div class="journey-cell"><span class="visit-pill oral">MICCAI 2026 · Oral</span><span class="visit-pill">Humboldt Fellowship 2026</span><p class="journey-outcome">Single-mask structural self-consistency</p><p class="journey-description">Co-authored <a href="https://papers.miccai.org/miccai-2026/0248-Paper1603.html" target="_blank" rel="noopener noreferrer">an MICCAI 2026 Oral paper</a> on annotation noise detection.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">UT Southwestern → Germany</p><p class="journey-description">Postdoctoral researcher at UT Southwestern Medical Center; selected for a Humboldt Research Fellowship in Germany.</p></div>
+              </li>
+              <li class="journey-row ongoing-row">
+                <div class="journey-cell"><h4 class="journey-name">Kaixin Chen</h4><p class="journey-stage">PhD visiting researcher<br>HKUST (Guangzhou)</p></div>
+                <div class="journey-cell"><span class="visit-pill current">AAAI submission</span><span class="visit-pill current">ICLR submission</span><p class="journey-outcome">Machine learning research collaboration</p><p class="journey-description">Collaborative manuscripts submitted to AAAI and ICLR; review outcomes pending.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">HKUST (Guangzhou)</p><p class="journey-description">PhD student at the Hong Kong University of Science and Technology (Guangzhou); ongoing collaboration.</p></div>
+              </li>
+              <li class="journey-row ongoing-row">
+                <div class="journey-cell"><h4 class="journey-name">Jie Qiao</h4><p class="journey-stage">Undergraduate visiting student<br>Wuhan University</p></div>
+                <div class="journey-cell"><span class="visit-pill">ECCV 2026</span><p class="journey-outcome">Online video instance segmentation</p><p class="journey-description">First author of <a href="https://nothing898.github.io/MiNQVIS/" target="_blank" rel="noopener noreferrer">MiNQVIS (ECCV 2026)</a> on robust video instance segmentation.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">ECCV 2026 publication</p><p class="journey-description">Published a top-tier computer vision paper during undergraduate research.</p></div>
+              </li>
+              <li class="journey-row ongoing-row">
+                <div class="journey-cell"><h4 class="journey-name">Jiaxin Chen</h4><p class="journey-stage">Master’s visiting intern<br>TU Dresden</p></div>
+                <div class="journey-cell"><span class="visit-pill current">Current research internship</span><p class="journey-outcome">Compulsory research internship</p><p class="journey-description">Recently joined for a compulsory Master’s internship; research activities are in progress.</p></div>
+                <div class="journey-cell"><p class="journey-outcome">TU Dresden · ongoing</p><p class="journey-description">Current visiting intern; research outcomes are not yet available.</p></div>
+              </li>
+            </ol>
+            <p class="visit-footnote">This overview describes selected collaborations and subsequent career developments; it does not imply that later achievements were caused solely by the visit. Manuscripts under review are not listed as accepted publications.</p>
+            <div class="visit-info" id="visit-inquiry">
+              <h3>Interested in Visiting?</h3>
+              <p>I continue to welcome <strong>online and on-site visiting students and scholars</strong>, subject to research fit, mentoring capacity, and applicable institutional arrangements. I especially value curiosity, independence, clear communication, and a commitment to careful research.</p>
+              <p>For an inquiry, please send a short introduction, your <strong>CV or academic background</strong>, research interests, relevant projects or publications (if available), and your preferred visit format and dates. You are also welcome to propose a project based on one of the <a href="https://www.kaggle.com/xiaoweixumedicalai/datasets" target="_blank" rel="noopener noreferrer">open datasets</a>. Previous publications are not required for early-stage students.</p>
+              <p><strong>Contact:</strong> <a href="mailto:xiaoweixu.ai@gmail.com?subject=Visiting%20Research%20Inquiry">xiaoweixu.ai@gmail.com</a> · <a href="mailto:xiaowei.xu@uni-leipzig.de?subject=Visiting%20Research%20Inquiry">xiaowei.xu@uni-leipzig.de</a></p>
+            </div>
+          </div>
+        </section>
 
         <!-- News Section -->
         <section name="news" id="news">
@@ -338,9 +521,8 @@
 
                         <ul>
                             <li class="new-appointment"><span class="label label-primary">ScaDS.AI</span> October 2026: I joined <a href="https://scads.ai/">ScaDS.AI, Leipzig University</a> as a Junior Research Group Leader for Machine Learning.</li>
-                            <li class="hiring-news"><span class="label label-danger">HIRING</span> <strong>Two full-time PhD positions are open in our group.</strong> <span class="application-email">Temporary application email: xiaoweixu.ai@gmail.com (university email unavailable)</span> <a href="#open-positions">Research topics and application details &raquo;</a></li>
 
-                            <li><span class="label label-success"><font color="white">NSFC'26</font></a></span> August, 2026:  one NSFC proposal (PI: Xiaowei Xu, 530K CNY) is approved</li> 
+<li><span class="label label-success"><font color="white">NSFC'26</font></a></span> August, 2026:  one NSFC proposal (PI: Xiaowei Xu, 530K CNY) is approved</li> 
                             <li><span class="label label-success"><font color="white">MICCAI'26</font></a></span> July, 2026:  one MICCAI paper is accepted (Oral!)</li> 
                             <li><span class="label label-success"><font color="white">Guangzhou'26</font></a></span> June, 2026:  one ECCV paper is accepted</li> 
                             <li><span class="label label-success"><font color="white">Guangzhou'25</font></a></span> May, 2025:  one proposal (Guangzhou Science and Technology Project, 1M CNY, PI: Xiaowei Xu) is approved</li> 
@@ -609,7 +791,7 @@
 
                         <span class="label label-success">Journal editors</span>
                         <ul>
-                            <li> <b>Pattern Recognition <a href="https://www.sciencedirect.com/journal/pattern-recognition" target="_blank">(PR, IF=7.5, 中科院一区)</b></a></li>
+                            <li> <b>Pattern Recognition <a href="https://www.sciencedirect.com/journal/pattern-recognition" target="_blank">(PR, IF=9.3)</b></a></li>
                             <li> <b>International Journal of Cardiovascular Imaging <a href="https://link.springer.com/journal/10554" target="_blank">(Specific for cardiovascular diseases)</b></a> </li>
                         </ul>
                         <span class="label label-success">Conference Program Committee</span>
@@ -813,7 +995,7 @@
                                     <strong>Office:</strong> D03.41<br>
                                     <strong>Email:</strong> <a href="mailto:xiaowei.xu@uni-leipzig.de">xiaowei.xu@uni-leipzig.de</a>
                                 </p>
-                                <p><strong>Temporary contact (university email currently unavailable):</strong> <a class="application-email" href="mailto:xiaoweixu.ai@gmail.com">xiaoweixu.ai@gmail.com</a>. For PhD applications and research inquiries, please use this address until university email service is restored.</p>
+                                <p><strong>Alternative contact:</strong> <a href="mailto:xiaoweixu.ai@gmail.com">xiaoweixu.ai@gmail.com</a>. For visiting research and collaboration inquiries, you may use this alternative contact address.</p>
                             </div>
 
                             <div align="left" class="col-md-2">
